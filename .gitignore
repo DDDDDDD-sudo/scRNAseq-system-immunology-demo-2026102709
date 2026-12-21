@@ -1,0 +1,6 @@
+data/raw/
+results/objects/
+*.rds
+*.h5ad
+*.fastq
+.Rhistory
